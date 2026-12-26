@@ -1,5 +1,5 @@
 // Package byteio helps with writing binary data in both big and little endian.
-package byteio // import "vimagination.zapto.org/byteio"
+package byteio
 
 import "io"
 
